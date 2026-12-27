@@ -1,0 +1,62 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* header with background image */
+header {
+  background-image: url("../images/header-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 200px 20px 150px;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.section h2 {
+  margin-bottom: 40px;
+}
+
+.icon {
+  font-size: 50px;
+}
+
+.project {
+  margin-bottom: 25px;
+  cursor: pointer;
+}
+
+.project:hover {
+  box-shadow: 0 0 15px gray;
+}
+
+.circle {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+#contactForm {
+  max-width: 500px;
+  margin: auto;
+}
+
+#contactForm .form-control {
+  margin-bottom: 15px;
+}
+
+#result {
+  margin-top: 15px;
+}
+
+footer {
+  background-color: #212529;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}

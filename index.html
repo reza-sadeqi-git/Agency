@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple agency website made with HTML, CSS, Bootstrap and JavaScript">
+  <title>My Agency Website</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Agency</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- header -->
+  <header>
+    <h3>Welcome to our studio!</h3>
+    <h1>It's nice to meet you</h1>
+    <a href="#services" class="btn btn-warning btn-lg">Tell me more</a>
+  </header>
+
+  <!-- Services section -->
+  <section id="services" class="section ">
+    <div class="container text-center">
+      <h2>Services</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="icon">🛒</div>
+          <h4>Online Shop</h4>
+          <p>We make simple online shops for small businesses.</p>
+        </div>
+        <div class="col-md-4">
+          <div class="icon">💻</div>
+          <h4>Responsive Design</h4>
+          <p>Our websites work on phones and computers.</p>
+        </div>
+        <div class="col-md-4">
+          <div class="icon">🔒</div>
+          <h4>Web Security</h4>
+          <p>We help to keep your website safe.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio section -->
+  <section id="portfolio" class="section bg-light">
+    <div class="container text-center">
+      <h2>Portfolio</h2>
+      <div class="row">
+        <div class="col-md-4 col-sm-6">
+          <div class="card project" onclick="showProject('Threads', 'Illustration', 'images/portfolio/1.jpg')">
+            <img src="images/portfolio/1.jpg" class="card-img-top" alt="Threads">
+            <div class="card-body">
+              <h5>Threads</h5>
+              <p>Illustration</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="card project" onclick="showProject('Explore', 'Graphic Design', 'images/portfolio/2.jpg')">
+            <img src="images/portfolio/2.jpg" class="card-img-top" alt="Explore">
+            <div class="card-body">
+              <h5>Explore</h5>
+              <p>Graphic Design</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="card project" onclick="showProject('Finish', 'Identity', 'images/portfolio/3.jpg')">
+            <img src="images/portfolio/3.jpg" class="card-img-top" alt="Finish">
+            <div class="card-body">
+              <h5>Finish</h5>
+              <p>Identity</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="card project" onclick="showProject('Lines', 'Branding', 'images/portfolio/4.jpg')">
+            <img src="images/portfolio/4.jpg" class="card-img-top" alt="Lines">
+            <div class="card-body">
+              <h5>Lines</h5>
+              <p>Branding</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="card project" onclick="showProject('Southwest', 'Website Design', 'images/portfolio/5.jpg')">
+            <img src="images/portfolio/5.jpg" class="card-img-top" alt="Southwest">
+            <div class="card-body">
+              <h5>Southwest</h5>
+              <p>Website Design</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="card project" onclick="showProject('Window', 'Photography', 'images/portfolio/6.jpg')">
+            <img src="images/portfolio/6.jpg" class="card-img-top" alt="Window">
+            <div class="card-body">
+              <h5>Window</h5>
+              <p>Photography</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About section -->
+  <section id="about" class="section ">
+    <div class="container text-center">
+      <h2>About</h2>
+      <div class="row">
+        <div class="col-md-3 col-sm-6">
+          <img src="images/about/1.jpg" class="circle" alt="Our beginning">
+          <h5>2009-2011</h5>
+          <p>Our beginning</p>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <img src="images/about/2.jpg" class="circle" alt="The agency started">
+          <h5>2011</h5>
+          <p>The agency started</p>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <img src="images/about/3.jpg" class="circle" alt="More services">
+          <h5>2015</h5>
+          <p>More services</p>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <img src="images/about/4.jpg" class="circle" alt="Our team got bigger">
+          <h5>2020</h5>
+          <p>Our team got bigger</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Team section -->
+  <section id="team" class="section bg-light">
+    <div class="container text-center">
+      <h2>Our Team</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <img src="images/team/1.jpg" class="circle" alt="Parveen Anand">
+          <h4>Parveen Anand</h4>
+          <p>Designer</p>
+        </div>
+        <div class="col-md-4">
+          <img src="images/team/2.jpg" class="circle" alt="Diana Petersen">
+          <h4>Diana Petersen</h4>
+          <p>Marketer</p>
+        </div>
+        <div class="col-md-4">
+          <img src="images/team/3.jpg" class="circle" alt="Larry Parker">
+          <h4>Larry Parker</h4>
+          <p>Developer</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Us section -->
+  <section id="contact" class="section ">
+    <div class="container text-center">
+      <h2>Contact Us</h2>
+      <form id="contactForm" novalidate>
+        <input type="text" id="name" class="form-control" placeholder="Your name">
+        <input type="email" id="email" class="form-control" placeholder="Your email">
+        <input type="tel" id="phone" class="form-control" placeholder="Your phone">
+        <textarea id="message" class="form-control" rows="4" placeholder="Your message"></textarea>
+        <button type="submit" class="btn btn-warning">Send</button>
+        <p id="result"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>My Agency Website - 2026</p>
+  </footer>
+
+  <!-- one modal for all projects -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalTitle"></h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img id="modalImage" class="img-fluid" src="images/portfolio/1.jpg" alt="">
+          <p id="modalCategory"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
