@@ -2,7 +2,7 @@
 
 A simple one-page website for a sample agency. I made it to practice web development.
 
-**[Live demo](https://reza-sadeqi-git.github.io/agency/)**
+**[Live demo](https://reza-sadeqi-git.github.io/Agency/)**
 
 ![screenshot](docs/screenshot.png)
 
