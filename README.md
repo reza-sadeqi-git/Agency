@@ -22,4 +22,4 @@ Open `index.html` in your browser.
 
 ## Credits
 
-The design and images are based on the [Agency theme](https://startbootstrap.com/theme/Agency) by Start Bootstrap (MIT License, see `THIRD-PARTY.txt`).
+The design and images are based on the [Agency theme](https://startbootstrap.com/theme/agency) by Start Bootstrap (MIT License, see `THIRD-PARTY.txt`).
